@@ -1,0 +1,113 @@
+.screenCenter {
+  width: 100%;
+  height: 100vh;
+  /* background-color: red; */
+  display: flex;
+  background-color: whitesmoke;
+}
+.LoginPage {
+  width: 400px;
+  /* background-color: #fff; */
+  border-radius: 10px;
+  margin: auto;
+  padding: 20px;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+.screenCenter input {
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  outline: none;
+  padding: 8px 15px;
+  color: #000;
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.screenCenter input:hover {
+  border-color: #a5a4a4;
+}
+.screenCenter input:focus {
+  border-color: blue;
+}
+
+.OR_or {
+  /* background-color: #862929; */
+  width: 100%;
+  /* padding: 20px; */
+  margin-bottom: 12px;
+  width: 100%;
+  text-align: center;
+  font-weight: 600;
+  letter-spacing: 1px;
+  font-size: 17px;
+  position: relative;
+}
+
+.OR_or::before {
+  content: "";
+  width: 44%;
+  position: absolute;
+  top: 50%;
+  right: 0px;
+  height: 2px;
+  color: #ccc;
+  background-color: #ccc;
+}
+.OR_or::after {
+  content: "";
+  width: 44%;
+  position: absolute;
+  top: 50%;
+  left: 0px;
+  height: 2px;
+  color: #ccc;
+  background-color: #ccc;
+}
+
+.Connect-With-Google {
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  outline: none;
+  padding: 8px 15px;
+  color: #2268bb;
+  font-weight: 600;
+  width: 100%;
+  text-align: center;
+  cursor: pointer;
+}
+
+.Submit_btn {
+  outline: none;
+  border: none;
+  background-color: #2268bb;
+  color: #fff;
+  font-size: 19px;
+  width: 100%;
+  font-weight: 600;
+  letter-spacing: 1px;
+  padding: 7px 16px;
+  border-radius: 5px;
+  margin: 20px 0px;
+  cursor: pointer;
+  box-shadow: 0 10px 25px rgba(99, 102, 241, 0.25);
+}
+
+.Bottom_Button p {
+  font-weight: 600;
+}
+
+.Pass_error {
+  font-size: 14px;
+  color: red;
+  font-weight: 500;
+  margin-top: -5px;
+}
+.Bottom_Button p span {
+  cursor: pointer;
+  color: #2268bb;
+  margin-left: 7px;
+}
+
+.Submit_btn:disabled {
+  background-color: black;
+}
